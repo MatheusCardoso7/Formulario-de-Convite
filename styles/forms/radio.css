@@ -1,0 +1,147 @@
+.radio-wrapper {
+  display: flex;
+  background: var(--input-base);
+  padding: 4px;
+  gap: 8px;
+  border-radius: 10px;
+  width: fit-content;
+  border: 1px solid var(--input-stroke);
+  width: 100%;
+}
+
+.radio-wrapper label {
+  display: flex;
+  flex: 1;
+  position: relative;
+}
+
+.radio-wrapper input {
+  position: absolute;
+  opacity: 0;
+  inset: 0;
+  cursor: pointer;
+}
+
+.option {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+  flex: 1;
+  justify-content: center;
+}
+
+.radio-wrapper input:checked + .option {
+  background: var(--shape-button);
+}
+
+.radio-wrapper input:checked + .option .icon {
+  color: var(--brand-light);
+}
+
+.radio-wrapper input:checked + .option .type-text {
+  color: var(--text-heading);
+  font-weight: 600;
+}
+
+.option {
+  background: transparent;
+}
+
+.option .icon {
+  color: var(--input-placeholder);
+}
+
+.option .type-text {
+  color: var(--text-body);
+}
+
+.colors p {
+  font: var(--text-sm);
+  color: var(--text-body);
+  margin-bottom: 1rem;
+}
+
+.color-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  margin-bottom: 1.75rem;
+}
+
+.color-option {
+  position: relative;
+  display: inline-block;
+}
+
+.color-option input {
+  position: absolute;
+  opacity: 0;
+  inset: 0;
+  cursor: pointer;
+}
+
+.color {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: block;
+  cursor: pointer;
+  border: 6px solid var(--shape-button);
+}
+
+.color-option input:checked + .color {
+  outline: 2px solid var(--brand-light);
+}
+
+
+.themes p {
+  font: var(--text-sm);
+  color: var(--text-body);
+  margin-bottom: 1rem;
+}
+
+.theme-wrapper {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr; 
+  gap: 0.5rem;
+  margin-bottom: 1.75rem;
+}
+
+.theme-wrapper input {
+  position: absolute;
+  opacity: 0;
+  inset: 0;
+  cursor: pointer;
+}
+
+.theme-option {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  align-content: center;
+  background-color: var(--shape-button);
+  border-radius: 0.5rem;
+  border: 1px solid var(--input-stroke);
+  position: relative;
+}
+
+figure {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0.25rem;
+  border-radius: 0.5rem;
+}
+
+figcaption {
+  padding: 0.25rem;
+}
+
+.theme-option input:checked + figure {
+  outline: 2px solid var(--brand-light);
+  outline-offset: 2px;
+}

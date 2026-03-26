@@ -1,0 +1,47 @@
+.event-info  input,
+textarea, .contact-info input {
+  appearance: none;
+  width: 100%;
+  border-radius: 0.5rem;
+  border: 1px solid var(--input-stroke);
+
+  padding: 0.813rem 1rem;
+
+  font: var(--text-md);
+  background-color: var(--input-base);
+}
+
+input[type="datetime-local"] {
+  position: relative;
+  color: var(--input-placeholder);
+
+  &::-webkit-calendar-picker-indicator {
+    opacity: 0;
+  }
+ }
+
+ .error {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font: var(--text-xs);
+  color: var(--danger);
+  opacity: 0;
+}
+
+input:invalid {
+  outline: 2px solid var(--danger) ;
+}
+
+input:invalid + .error {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font: var(--text-xs);
+  color: var(--danger);
+  opacity: 1;
+}
+
+input:not(:focus):valid + .error {
+  opacity: 0;
+}
